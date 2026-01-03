@@ -1,0 +1,5 @@
+{
+  "name": "VitalsLog AI",
+  "description": "A comprehensive health tracking application for Blood Pressure, Pulse, and Blood Sugar. Features CSV export, trend visualization, and AI-powered health insights.",
+  "requestFramePermissions": []
+}
